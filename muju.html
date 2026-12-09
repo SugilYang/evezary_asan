@@ -3,295 +3,299 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>덕유산 가족여행 · 12.27~28</title>
+<meta name="theme-color" content="#14213d">
+<title>덕유산, 우리 가족 1박 2일</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
 <style>
+:root{
+  --night:#14213d; --frost:#f5f9fc; --shade:#9fc3dc;
+  --meoru:#6b2d5c; --gold:#f2b84b; --ink:#1d2a3a; --mute:#5f7084; --line:#d7e3ec;
+  --serif:"Gowun Batang",serif; --sans:"Pretendard",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:#eaf4fb;color:#24323d;word-break:keep-all;overflow-wrap:break-word;line-height:1.55}
-.wrap{max-width:520px;margin:0 auto;position:relative}
-.jua{font-family:"Jua",sans-serif;font-weight:400}
-#snow{position:fixed;inset:0;pointer-events:none;z-index:50}
+html{background:var(--night)}
+body{font-family:var(--sans);color:var(--ink);background:var(--frost);word-break:keep-all;overflow-wrap:break-word;line-height:1.6;-webkit-font-smoothing:antialiased}
+.page{max-width:560px;margin:0 auto;background:var(--frost);overflow:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 
-/* hero */
-.hero{position:relative;height:560px;overflow:hidden;background:linear-gradient(#8fd0ff 0%,#c9ebff 45%,#fff3df 100%)}
-.hero svg{position:absolute;left:0;bottom:0;width:100%;height:100%}
-.hero .txt{position:absolute;top:44px;left:0;right:0;text-align:center;z-index:2}
-.hero .tag{display:inline-block;background:#ff7a59;color:#fff;font-size:14px;padding:5px 14px;border-radius:20px;box-shadow:0 3px 0 #e05a39}
-.hero h1{font-size:40px;color:#1f3c5a;margin-top:12px;line-height:1.2;text-shadow:0 3px 0 #fff}
-.hero .date{font-size:20px;color:#1f3c5a;margin-top:6px}
-.dday{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);background:#fff;border-radius:22px;padding:10px 22px;box-shadow:0 6px 18px rgba(31,60,90,.18);text-align:center;z-index:2;white-space:nowrap}
-.dday b{font-size:30px;color:#ff7a59}
-.dday span{display:block;font-size:13px;color:#5b6b78}
+.hero{position:relative;height:100svh;min-height:680px;max-height:900px;background:linear-gradient(180deg,#0f1a33 0%,#1f3157 55%,#3d5a86 100%);color:var(--frost);overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero svg.land{position:absolute;left:0;bottom:0;width:100%;height:68%}
+.hero .head{position:relative;z-index:2;padding:52px 26px 0}
+.hero .kicker{font-size:15px;color:var(--shade)}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:96px;line-height:1;letter-spacing:-.02em;margin:14px 0 0 -4px}
+.hero .sub{font-family:var(--serif);font-size:22px;margin-top:14px;color:#e6eef5}
+.hero .when{position:absolute;z-index:2;left:26px;right:26px;bottom:26px;display:flex;justify-content:space-between;align-items:flex-end;color:var(--night)}
+.hero .when .d{font-size:15px;line-height:1.45}
+.hero .when .d b{display:block;font-size:17px}
+.hero .when .cnt{text-align:right;font-size:14px}
+.hero .when .cnt b{display:block;font-family:var(--serif);font-size:44px;line-height:1;color:var(--meoru)}
+.rise{animation:rise 1.6s cubic-bezier(.2,.7,.2,1) both}
+.rise.r2{animation-delay:.15s}.rise.r3{animation-delay:.3s}
+@keyframes rise{from{transform:translateY(60px);opacity:0}to{transform:none;opacity:1}}
+.fade{animation:fade 1.2s .6s both}@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 
-/* sections */
-section{padding:26px 16px 8px}
-h2{font-size:26px;color:#1f3c5a;margin-bottom:12px;display:flex;align-items:center;gap:8px}
-h2 .em{font-size:28px}
-.card{background:#fff;border-radius:18px;padding:16px;box-shadow:0 4px 14px rgba(31,60,90,.08);margin-bottom:12px}
-.who{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
-.who div{background:#fff7e8;border-radius:14px;padding:10px 12px;text-align:center;min-width:86px}
-.who div .e{font-size:28px;display:block}
-.who div small{font-size:13px;color:#5b6b78}
-.dep{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.dep .card{margin:0;text-align:center}
-.dep .card .t{font-size:30px;color:#ff7a59}
-.dep .card .p{font-size:15px;color:#1f3c5a;font-weight:bold}
-.dep .card small{font-size:13px;color:#5b6b78;display:block}
-.meet{background:linear-gradient(135deg,#2a9d8f,#3bb4a5);color:#fff;text-align:center;border-radius:18px;padding:14px;margin-top:10px}
-.meet b{font-size:18px}
+section{padding:48px 26px}
+h2{font-family:var(--serif);font-weight:700;font-size:30px;line-height:1.3;color:var(--night);margin-bottom:18px}
+.lead{font-size:17px;color:var(--mute)}
 
-/* day */
-.dayhead{border-radius:20px;overflow:hidden;margin-bottom:14px;position:relative;height:150px}
-.dayhead svg{width:100%;height:100%;display:block}
-.dayhead .lbl{position:absolute;left:16px;top:14px;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.35)}
-.dayhead .lbl b{font-size:28px;display:block;line-height:1.1}
-.dayhead .lbl span{font-size:15px}
-.tl{position:relative;padding-left:22px}
-.tl:before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:3px;background:repeating-linear-gradient(#bcd7ea 0 8px,transparent 8px 14px);border-radius:2px}
-.st{position:relative;margin-bottom:12px}
-.st:before{content:"";position:absolute;left:-20px;top:20px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--c,#2a9d8f)}
-.st .card{margin:0;border-left:5px solid var(--c,#2a9d8f)}
-.st .tm{font-size:14px;color:var(--c,#2a9d8f);font-weight:bold}
-.st .nm{font-size:18px;font-weight:bold;color:#1f3c5a;margin:2px 0 4px}
-.st .ds{font-size:14px;color:#5b6b78}
-.st .ad{font-size:13px;color:#7d8b96;margin-top:6px}
-.btns{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
-.btns a{flex:1;min-width:120px;text-align:center;text-decoration:none;font-size:14px;font-weight:bold;padding:9px 8px;border-radius:12px;white-space:nowrap}
-.nav{background:#03c75a;color:#fff}
-.tel{background:#eef3f7;color:#1f3c5a}
-.opt{display:inline-block;background:#ffe7a8;color:#8a5a00;font-size:12px;padding:1px 8px;border-radius:10px;margin-left:4px;vertical-align:2px}
+.family{display:flex;align-items:center;gap:18px}
+.family .n{font-family:var(--serif);font-size:88px;line-height:.9;color:var(--night)}
+.family p{font-size:17px;line-height:1.7}
+.family p span{color:var(--mute);font-size:15px;display:block}
 
-/* checklist */
-.chk label{display:flex;align-items:center;gap:10px;padding:11px 4px;border-bottom:1px dashed #e1e9ef;font-size:16px;cursor:pointer}
-.chk label:last-child{border-bottom:none}
-.chk input{width:22px;height:22px;accent-color:#2a9d8f;flex-shrink:0}
-.chk input:checked+span{text-decoration:line-through;color:#9aa8b3}
-.tip{background:#fff3df;border-radius:14px;padding:12px 14px;font-size:14px;color:#6b4e1f;margin-top:10px}
-footer{text-align:center;padding:30px 16px 40px;color:#7d8b96;font-size:13px}
-footer .big{font-size:22px;color:#1f3c5a;margin-bottom:4px}
+.route{background:#fff;border-radius:6px 28px 6px 28px;padding:22px 20px 18px;box-shadow:0 1px 0 var(--line)}
+.route svg{width:100%;height:auto;display:block}
+.route .note{font-size:15px;color:var(--mute);margin-top:10px}
+
+.band{position:relative;height:300px;color:#fff;overflow:hidden}
+.band svg{position:absolute;inset:0;width:100%;height:100%}
+.band .t{position:absolute;left:26px;bottom:24px;z-index:2}
+.band .t small{font-size:15px;opacity:.85;display:block}
+.band .t b{font-family:var(--serif);font-weight:700;font-size:40px;line-height:1.15;display:block}
+
+.day{padding:34px 26px 18px}
+.stop{display:grid;grid-template-columns:64px 1fr;gap:0 14px;padding:22px 0;border-bottom:1px solid var(--line)}
+.stop:last-child{border-bottom:none}
+.stop .tm{font-family:var(--serif);font-weight:700;font-size:22px;color:var(--meoru);line-height:1.3}
+.day.d2 .stop .tm{color:#1d6fa5}
+.stop h3{font-size:20px;font-weight:700;color:var(--night);line-height:1.35}
+.stop h3 em{font-style:normal;font-size:13px;font-weight:600;color:#8a5a00;background:#fbe9bd;border-radius:4px;padding:2px 7px;margin-left:6px;vertical-align:3px;white-space:nowrap}
+.stop p{font-size:16px;color:#3c4c5e;margin-top:6px}
+.stop address{font-style:normal;font-size:14px;color:var(--mute);margin-top:8px}
+.acts{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.acts a{text-decoration:none;font-size:15px;font-weight:600;padding:10px 18px;border-radius:999px;white-space:nowrap}
+.acts .go{background:var(--night);color:#fff}
+.acts .call{background:#e7eff5;color:var(--night)}
+
+.pack{background:var(--night);color:var(--frost)}
+.pack h2{color:var(--frost)}
+.pack .lead{color:var(--shade)}
+.pack ul{list-style:none;margin-top:18px}
+.pack li label{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(159,195,220,.25);font-size:17px;cursor:pointer}
+.pack input{appearance:none;-webkit-appearance:none;width:24px;height:24px;border:2px solid var(--shade);border-radius:50%;flex-shrink:0;display:grid;place-content:center;cursor:pointer}
+.pack input:checked{background:var(--gold);border-color:var(--gold)}
+.pack input:checked::after{content:"";width:10px;height:6px;border:solid var(--night);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg) translate(1px,-1px)}
+.pack input:checked+span{opacity:.5;text-decoration:line-through}
+.pack .warn{margin-top:22px;font-size:15px;color:var(--shade);line-height:1.7}
+footer{background:var(--night);color:var(--shade);text-align:center;padding:10px 26px 46px;font-family:var(--serif);font-size:20px}
+@media (prefers-reduced-motion:reduce){.rise,.fade{animation:none}}
 </style>
 </head>
 <body>
-<canvas id="snow"></canvas>
-<div class="wrap">
+<div class="page">
 
-<!-- HERO -->
-<div class="hero">
-  <div class="txt">
-    <span class="tag">⛄ 우리 가족 겨울여행</span>
-    <h1 class="jua">덕유산으로<br>눈꽃 보러 가요!</h1>
-    <div class="date jua">2026. 12. 27(일) ~ 28(월)</div>
+<header class="hero">
+  <canvas id="sky"></canvas>
+  <div class="head">
+    <div class="kicker fade">2026 겨울, 우리 가족 여행</div>
+    <h1>덕유산</h1>
+    <div class="sub">눈꽃 보러 가는 1박 2일</div>
   </div>
-  <svg viewBox="0 0 400 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <circle cx="345" cy="285" r="30" fill="#ffd36b"/><circle cx="345" cy="285" r="44" fill="#ffd36b" opacity=".25"/>
-    <!-- far ridge -->
-    <path d="M0 360 L70 300 L120 330 L190 250 L250 310 L300 270 L360 320 L400 300 L400 560 L0 560Z" fill="#a9c9e4"/>
-    <path d="M190 250 L170 270 L182 268 L190 280 L200 266 L212 272Z" fill="#fff"/>
-    <!-- main peak 향적봉 -->
-    <path d="M0 420 L90 330 L150 370 L235 270 L300 340 L350 315 L400 350 L400 560 L0 560Z" fill="#6f9fc8"/>
-    <path d="M235 270 L210 296 L224 292 L236 306 L248 290 L262 298Z" fill="#fff"/>
-    <path d="M90 330 L74 347 L86 344 L94 352 L104 343Z" fill="#fff"/>
-    <!-- 상제루 pavilion on 설천봉 -->
-    <g transform="translate(272 318)">
-      <path d="M-14 0 L14 0 L10 -6 L-10 -6Z" fill="#8b3a2b"/>
-      <path d="M-18 -6 Q0 -16 18 -6 L12 -10 Q0 -18 -12 -10Z" fill="#3e5f4f"/>
-      <rect x="-8" y="0" width="16" height="7" fill="#d9b48a"/>
+
+  <svg class="land" viewBox="0 0 400 460" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="r1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b78a6"/><stop offset="1" stop-color="#3d5a86"/></linearGradient>
+      <linearGradient id="r2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb0d3"/><stop offset="1" stop-color="#6d8fb8"/></linearGradient>
+      <linearGradient id="snowg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfeaf3"/></linearGradient>
+    </defs>
+    <circle cx="318" cy="40" r="22" fill="#fdf4d6" opacity=".95"/>
+    <circle cx="318" cy="40" r="40" fill="#fdf4d6" opacity=".08"/>
+    <g class="rise">
+      <path d="M0 210 L40 185 L80 200 L130 150 L175 182 L215 160 L260 190 L300 165 L350 195 L400 175 L400 460 L0 460Z" fill="url(#r1)"/>
+      <path d="M130 150 L118 162 L127 160 L133 167 L141 159Z" fill="#e8f0f7" opacity=".8"/>
+      <path d="M215 160 L206 169 L214 168 L220 173 L226 167Z" fill="#e8f0f7" opacity=".8"/>
     </g>
-    <!-- gondola cable -->
-    <path d="M30 470 Q160 400 272 326" stroke="#4b5b67" stroke-width="1.6" fill="none"/>
-    <g class="gon"><g transform="translate(0 0)">
-      <line x1="0" y1="0" x2="0" y2="9" stroke="#4b5b67" stroke-width="1.4"/>
-      <rect x="-9" y="9" width="18" height="14" rx="4" fill="#ff7a59"/>
-      <rect x="-6" y="12" width="12" height="5" rx="1.5" fill="#dff3ff"/>
-    </g></g>
-    <!-- snowy foreground with trees -->
-    <path d="M0 470 Q100 440 200 465 T400 455 L400 560 L0 560Z" fill="#fff"/>
-    <g fill="#2f7d5b">
-      <path d="M40 470 l14 -40 l14 40z"/><path d="M44 452 l10 -26 l10 26z"/>
-      <path d="M350 465 l16 -46 l16 46z"/><path d="M355 444 l11 -30 l11 30z"/>
-      <path d="M318 470 l10 -28 l10 28z"/>
+    <g class="rise r2">
+      <path d="M0 270 L60 225 L105 245 L190 120 L238 175 L268 160 L330 215 L400 200 L400 460 L0 460Z" fill="url(#r2)"/>
+      <path d="M190 120 L168 148 L181 144 L191 156 L203 141 L216 150 L205 133Z" fill="#fff"/>
+      <path d="M268 160 L258 171 L266 169 L272 176 L280 168Z" fill="#fff"/>
+      <g transform="translate(268 160)">
+        <path d="M-12 0 h24 l-3 -5 h-18z" fill="#4a2a28"/>
+        <path d="M-16 -5 Q0 -15 16 -5 L11 -9 Q0 -17 -11 -9Z" fill="#26384f"/>
+        <rect x="-7" y="0" width="14" height="6" fill="#f2b84b"/>
+      </g>
+      <path d="M20 360 Q150 300 266 168" stroke="#22324d" stroke-width="1.3" fill="none" opacity=".8"/>
+      <g transform="translate(150 292)"><line y2="7" stroke="#22324d" stroke-width="1.2"/><rect x="-7" y="7" width="14" height="11" rx="3" fill="#f2b84b"/><rect x="-4.5" y="9.5" width="9" height="4" rx="1" fill="#fff6dc"/></g>
     </g>
-    <g fill="#fff"><path d="M50 438 l4 -10 l4 10z"/><path d="M362 425 l4 -11 l4 11z"/></g>
-    <!-- snowman -->
-    <g transform="translate(110 492)">
-      <circle cx="0" cy="0" r="16" fill="#fff" stroke="#d6e6f2"/>
-      <circle cx="0" cy="-22" r="11" fill="#fff" stroke="#d6e6f2"/>
-      <circle cx="-4" cy="-24" r="1.6" fill="#333"/><circle cx="4" cy="-24" r="1.6" fill="#333"/>
-      <path d="M0 -21 l7 2 l-7 1z" fill="#ff7a59"/>
-      <path d="M-11 -14 h22 v4 h-22z" fill="#e63946"/>
+    <g class="rise r3">
+      <path d="M0 340 Q90 315 180 335 T400 325 L400 460 L0 460Z" fill="url(#snowg)"/>
+      <g fill="#fff" stroke="#c4d8e8" stroke-width="1.2">
+        <path d="M30 352 l15 -50 l15 50z"/><path d="M35 330 l10 -34 l10 34z"/>
+        <path d="M68 348 l10 -32 l10 32z"/>
+        <path d="M330 342 l17 -56 l17 56z"/><path d="M336 318 l11 -36 l11 36z"/>
+        <path d="M368 346 l11 -36 l11 36z"/>
+      </g>
+      <g stroke="#9fb9cf" stroke-width="1.6"><path d="M45 352 v10"/><path d="M347 342 v10"/><path d="M78 348 v8"/></g>
     </g>
   </svg>
-  <div class="dday jua"><b id="dd">D-?</b><span id="ddt">출발까지</span></div>
+
+  <div class="when fade">
+    <div class="d"><b>12월 27일 일요일</b>28일 월요일까지</div>
+    <div class="cnt"><b id="dd">18일</b><span id="ddt">남았어요</span></div>
+  </div>
+</header>
+
+<section>
+  <div class="family">
+    <div class="n">5</div>
+    <p>할아버지, 할머니, 아빠, 엄마, 아들<span>다섯 식구가 덕유산에서 만나요</span></p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <h2>각자 출발해서<br>무주읍에서 만나요</h2>
+  <div class="route">
+    <svg viewBox="0 0 320 220" role="img" aria-label="아산에서 11시, 익산에서 12시에 출발해 13시 30분 무주읍에서 만남">
+      <path d="M30 44 C130 44 170 116 262 120" fill="none" stroke="#14213d" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+      <path d="M30 176 C130 176 180 124 262 120" fill="none" stroke="#6b2d5c" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+      <circle cx="30" cy="44" r="7" fill="#14213d"/>
+      <circle cx="30" cy="176" r="7" fill="#6b2d5c"/>
+      <circle cx="262" cy="120" r="13" fill="#f2b84b"/><circle cx="262" cy="120" r="5" fill="#14213d"/>
+      <text x="22" y="22" font-size="15" font-weight="700" fill="#14213d" font-family="Pretendard,sans-serif">아산 11:00<tspan dx="8" font-size="12" font-weight="400" fill="#5f7084">아빠 엄마 아들</tspan></text>
+      <text x="22" y="208" font-size="15" font-weight="700" fill="#6b2d5c" font-family="Pretendard,sans-serif">익산 12:00<tspan dx="8" font-size="12" font-weight="400" fill="#5f7084">할아버지 할머니</tspan></text>
+      <text x="262" y="92" font-size="15" font-weight="700" fill="#14213d" text-anchor="middle" font-family="Pretendard,sans-serif">무주읍</text>
+      <text x="262" y="156" font-size="15" fill="#14213d" text-anchor="middle" font-family="Gowun Batang,serif" font-weight="700">13:30</text>
+    </svg>
+    <div class="note">점심 먹을 무주한우전문점 앞에서 만나요.</div>
+  </div>
+</section>
+
+<div class="band" style="background:#3b1c3a">
+  <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs><linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1630"/><stop offset=".6" stop-color="#6b2d5c"/><stop offset="1" stop-color="#b0567a"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".7" r=".6"><stop offset="0" stop-color="#f2b84b" stop-opacity=".9"/><stop offset="1" stop-color="#f2b84b" stop-opacity="0"/></radialGradient></defs>
+    <rect width="400" height="300" fill="url(#dusk)"/>
+    <path d="M0 300 L0 170 Q70 120 130 150 Q200 70 280 130 Q340 100 400 140 L400 300Z" fill="#2a1630"/>
+    <path d="M230 300 L230 215 Q280 150 330 215 L330 300Z" fill="#160a18"/>
+    <path d="M244 300 L244 222 Q280 175 316 222 L316 300Z" fill="url(#glow)"/>
+    <g fill="#5a2a4a"><rect x="258" y="262" width="44" height="6" rx="2"/><rect x="262" y="246" width="36" height="6" rx="2"/></g>
+    <path d="M400 30 Q360 40 350 80" stroke="#7aa35c" stroke-width="3" fill="none"/>
+    <g fill="#8c4fb0"><circle cx="344" cy="86" r="8"/><circle cx="359" cy="86" r="8"/><circle cx="351" cy="99" r="8"/><circle cx="336" cy="99" r="8"/><circle cx="366" cy="99" r="8"/><circle cx="344" cy="112" r="8"/><circle cx="359" cy="112" r="8"/><circle cx="351" cy="125" r="8"/></g>
+    <g fill="#fff" opacity=".25"><circle cx="341" cy="83" r="2.5"/><circle cx="356" cy="83" r="2.5"/><circle cx="348" cy="96" r="2.5"/></g>
+    <path d="M30 300 L170 120" stroke="#e8c9d6" stroke-width="2.5" opacity=".7"/>
+    <g transform="translate(112 196) rotate(-52)"><rect x="-16" y="-8" width="32" height="14" rx="4" fill="#f2b84b"/><rect x="-11" y="-5" width="22" height="5" rx="1" fill="#fff6dc"/></g>
+    <g fill="#fff" opacity=".7"><circle cx="40" cy="40" r="1.2"/><circle cx="120" cy="25" r="1"/><circle cx="200" cy="50" r="1.4"/><circle cx="260" cy="20" r="1"/><circle cx="80" cy="90" r="1"/></g>
+  </svg>
+  <div class="t"><small>첫째 날</small><b>12월 27일 일요일</b></div>
 </div>
 
-<!-- WHO -->
-<section>
-  <h2 class="jua"><span class="em">👨‍👩‍👧‍👦</span>함께 가요</h2>
-  <div class="card who">
-    <div><span class="e">👴</span><small>할아버지</small></div>
-    <div><span class="e">👵</span><small>할머니</small></div>
-    <div><span class="e">👨</span><small>아빠</small></div>
-    <div><span class="e">👩</span><small>엄마</small></div>
-    <div><span class="e">👦</span><small>아들</small></div>
-  </div>
-</section>
+<div class="day d1">
+  <div class="stop"><div class="tm">13:30</div><div>
+    <h3>점심, 무주한우전문점</h3>
+    <p>다 같이 만나서 한우와 버섯전골로 든든하게.</p>
+    <address>무주군 무주읍 읍내리 245-6 (무주군청 앞)</address>
+    <div class="acts"><a class="go" href="https://map.naver.com/p/search/%EB%AC%B4%EC%A3%BC%ED%95%9C%EC%9A%B0%EC%A0%84%EB%AC%B8%EC%A0%90" target="_blank" rel="noopener">길찾기</a><a class="call" href="tel:063-322-2444">전화</a></div>
+  </div></div>
+  <div class="stop"><div class="tm">14:30</div><div>
+    <h3>머루와인동굴</h3>
+    <p>산머루 와인을 맛보고 따뜻한 와인 족욕으로 몸을 녹여요. 족욕은 16시까지.</p>
+    <address>무주군 적상면 산성로 359</address>
+    <div class="acts"><a class="go" href="https://map.naver.com/p/search/%EB%AC%B4%EC%A3%BC%EB%A8%B8%EB%A3%A8%EC%99%80%EC%9D%B8%EB%8F%99%EA%B5%B4" target="_blank" rel="noopener">길찾기</a></div>
+  </div></div>
+  <div class="stop"><div class="tm">16:00</div><div>
+    <h3>태권도원 모노레일<em>시간 되면</em></h3>
+    <p>숙소 가는 길에 모노레일 타고 전망대까지. 탑승은 16시 30분까지.</p>
+    <address>무주군 설천면 무설로 1482</address>
+    <div class="acts"><a class="go" href="https://map.naver.com/p/search/%ED%83%9C%EA%B6%8C%EB%8F%84%EC%9B%90" target="_blank" rel="noopener">길찾기</a></div>
+  </div></div>
+  <div class="stop"><div class="tm">17:00</div><div>
+    <h3>숙소 체크인<em>예약 전</em></h3>
+    <p>무주평강펜션에서 짐 풀고 따뜻하게 쉬어요.</p>
+    <address>무주군 설천면 구천동1로 5</address>
+    <div class="acts"><a class="go" href="https://map.naver.com/p/search/%EB%AC%B4%EC%A3%BC%ED%8F%89%EA%B0%95%ED%8E%9C%EC%85%98" target="_blank" rel="noopener">길찾기</a><a class="call" href="tel:010-2629-2299">전화</a></div>
+  </div></div>
+  <div class="stop"><div class="tm">18:00</div><div>
+    <h3>다 같이 저녁</h3>
+    <p>숙소에서 바비큐, 아니면 구천동 산채정식.</p>
+  </div></div>
+</div>
 
-<!-- DEPART -->
-<section>
-  <h2 class="jua"><span class="em">🚗</span>출발해요</h2>
-  <div class="dep">
-    <div class="card"><div class="t jua">11:00</div><div class="p">우리 가족</div><small>아산 출발</small></div>
-    <div class="card"><div class="t jua">12:00</div><div class="p">할머니 · 할아버지</div><small>익산 출발</small></div>
-  </div>
-  <div class="meet"><b class="jua">13:30 무주읍에서 만나요!</b><br><span style="font-size:14px">점심 식당 앞에서 합류</span></div>
-</section>
+<div class="band" style="background:#4a8cc4">
+  <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs><linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6fa8"/><stop offset=".7" stop-color="#8cc3ea"/><stop offset="1" stop-color="#ffe2b8"/></linearGradient></defs>
+    <rect width="400" height="300" fill="url(#dawn)"/>
+    <circle cx="80" cy="200" r="34" fill="#fff1d0" opacity=".9"/>
+    <path d="M0 300 L0 220 L90 170 L150 205 L240 120 L300 175 L400 140 L400 300Z" fill="#dbe9f4"/>
+    <path d="M0 300 L0 250 L120 210 L200 240 L290 190 L400 230 L400 300Z" fill="#fff"/>
+    <g transform="translate(240 120)"><path d="M-10 0 h20 v-26 q-10 -6 -20 0z" fill="#5d6b78"/><rect x="-6" y="-21" width="12" height="16" fill="#e8eef3"/></g>
+    <g fill="#fff" stroke="#b7d0e3" stroke-width="1.4">
+      <path d="M300 260 l18 -66 l18 66z"/><path d="M306 232 l12 -42 l12 42z"/>
+      <path d="M344 264 l13 -46 l13 46z"/>
+      <path d="M30 266 l12 -40 l12 40z"/>
+    </g>
+    <path d="M0 60 L400 10" stroke="#1d3a5a" stroke-width="1.6"/>
+    <g transform="translate(250 29)"><line y2="10" stroke="#1d3a5a" stroke-width="1.6"/><rect x="-14" y="10" width="28" height="21" rx="6" fill="#f2b84b"/><rect x="-9" y="14" width="18" height="7" rx="2" fill="#fff6dc"/></g>
+  </svg>
+  <div class="t" style="color:var(--night)"><small>둘째 날</small><b>12월 28일 월요일</b></div>
+</div>
 
-<!-- DAY 1 -->
-<section>
-  <div class="dayhead">
-    <svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <rect width="400" height="150" fill="#7b3f61"/>
-      <path d="M0 150 L0 70 Q60 40 120 70 Q190 20 260 60 Q330 30 400 60 L400 150Z" fill="#5b2c48"/>
-      <!-- wine cave arch -->
-      <path d="M250 150 L250 95 Q290 50 330 95 L330 150Z" fill="#2b1424"/>
-      <path d="M262 150 L262 100 Q290 68 318 100 L318 150Z" fill="#ffb84d" opacity=".55"/>
-      <!-- grapes -->
-      <g fill="#b56ad6"><circle cx="355" cy="40" r="7"/><circle cx="369" cy="40" r="7"/><circle cx="362" cy="52" r="7"/><circle cx="348" cy="52" r="7"/><circle cx="376" cy="52" r="7"/><circle cx="355" cy="64" r="7"/><circle cx="369" cy="64" r="7"/><circle cx="362" cy="76" r="7"/></g>
-      <path d="M362 33 q4 -12 14 -14" stroke="#6bbf59" stroke-width="3" fill="none"/>
-      <!-- monorail + taekwondo -->
-      <path d="M150 150 L230 60" stroke="#f1e0c5" stroke-width="3"/>
-      <rect x="196" y="86" width="22" height="12" rx="3" fill="#ffd36b" transform="rotate(-48 207 92)"/>
-      <g transform="translate(150 98)" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none">
-        <circle cx="0" cy="-26" r="6" fill="#fff" stroke="none"/>
-        <path d="M0 -18 L0 4"/><path d="M0 -12 L-12 -4"/><path d="M0 -12 L12 -18"/>
-        <path d="M0 4 L-8 24"/><path d="M0 4 L24 -6"/>
-      </g>
-    </svg>
-    <div class="lbl jua"><b>1일차</b><span>12월 27일 일요일</span></div>
-  </div>
-  <div class="tl">
-    <div class="st" style="--c:#ff7a59"><div class="card">
-      <div class="tm">13:30</div><div class="nm">🍖 점심 · 무주한우전문점</div>
-      <div class="ds">다 같이 만나서 고기로 든든하게! 한우·버섯전골 등</div>
-      <div class="ad">무주군 무주읍 읍내리 245-6 (무주군청 앞)</div>
-      <div class="btns"><a class="nav" href="https://map.naver.com/p/search/%EB%AC%B4%EC%A3%BC%ED%95%9C%EC%9A%B0%EC%A0%84%EB%AC%B8%EC%A0%90" target="_blank">네이버지도 길찾기</a><a class="tel" href="tel:063-322-2444">📞 전화</a></div>
-    </div></div>
-    <div class="st" style="--c:#9b4dca"><div class="card">
-      <div class="tm">14:30</div><div class="nm">🍇 머루와인동굴</div>
-      <div class="ds">와인 시음하고 따뜻한 와인 족욕 (족욕은 16시까지)</div>
-      <div class="ad">무주군 적상면 산성로 359</div>
-      <div class="btns"><a class="nav" href="https://map.naver.com/p/search/%EB%AC%B4%EC%A3%BC%EB%A8%B8%EB%A3%A8%EC%99%80%EC%9D%B8%EB%8F%99%EA%B5%B4" target="_blank">네이버지도 길찾기</a></div>
-    </div></div>
-    <div class="st" style="--c:#e9a400"><div class="card">
-      <div class="tm">16:00</div><div class="nm">🥋 태권도원 모노레일<span class="opt">시간 되면</span></div>
-      <div class="ds">숙소 가는 길에 모노레일 타고 전망대로 (탑승 마감 16:30)</div>
-      <div class="ad">무주군 설천면 무설로 1482</div>
-      <div class="btns"><a class="nav" href="https://map.naver.com/p/search/%ED%83%9C%EA%B6%8C%EB%8F%84%EC%9B%90" target="_blank">네이버지도 길찾기</a></div>
-    </div></div>
-    <div class="st" style="--c:#2a9d8f"><div class="card">
-      <div class="tm">17:00</div><div class="nm">🏡 숙소 체크인<span class="opt">예정</span></div>
-      <div class="ds">무주평강펜션 · 짐 풀고 따뜻하게 쉬어요</div>
-      <div class="ad">무주군 설천면 구천동1로 5</div>
-      <div class="btns"><a class="nav" href="https://map.naver.com/p/search/%EB%AC%B4%EC%A3%BC%ED%8F%89%EA%B0%95%ED%8E%9C%EC%85%98" target="_blank">네이버지도 길찾기</a><a class="tel" href="tel:010-2629-2299">📞 전화</a></div>
-    </div></div>
-    <div class="st" style="--c:#e63946"><div class="card">
-      <div class="tm">18:00</div><div class="nm">🔥 다 같이 저녁</div>
-      <div class="ds">숙소 바비큐 파티 또는 구천동 산채정식</div>
-    </div></div>
-  </div>
-</section>
+<div class="day d2">
+  <div class="stop"><div class="tm">08:40</div><div>
+    <h3>덕유산 곤돌라</h3>
+    <p>평일이라 현장에서 표를 사요. 9시 첫 운행 전에 도착하기.</p>
+    <address>무주군 설천면 만선로 185 (무주덕유산리조트)</address>
+    <div class="acts"><a class="go" href="https://map.naver.com/p/search/%EB%AC%B4%EC%A3%BC%EB%8D%95%EC%9C%A0%EC%82%B0%EB%A6%AC%EC%A1%B0%ED%8A%B8%20%EA%B3%A4%EB%8F%84%EB%9D%BC" target="_blank" rel="noopener">길찾기</a><a class="call" href="tel:063-322-9000">전화</a></div>
+  </div></div>
+  <div class="stop"><div class="tm">09:30</div><div>
+    <h3>설천봉에서 향적봉까지</h3>
+    <p>눈꽃길 600m, 걸어서 20분쯤. 아이젠 꼭 차고 걸어요. 힘드시면 설천봉 상제루에서 쉬어도 돼요.</p>
+  </div></div>
+  <div class="stop"><div class="tm">12:00</div><div>
+    <h3>점심, 구천동맛집</h3>
+    <p>산채비빔밥과 정갈한 나물 반찬.</p>
+    <address>무주군 설천면 구천동1로 101</address>
+    <div class="acts"><a class="go" href="https://map.naver.com/p/search/%EA%B5%AC%EC%B2%9C%EB%8F%99%EB%A7%9B%EC%A7%91" target="_blank" rel="noopener">길찾기</a><a class="call" href="tel:063-322-2332">전화</a></div>
+  </div></div>
+  <div class="stop"><div class="tm">13:30</div><div>
+    <h3>각자 집으로</h3>
+    <p>할아버지, 할머니는 익산으로. 우리 가족은 아산으로.</p>
+  </div></div>
+</div>
 
-<!-- DAY 2 -->
-<section>
-  <div class="dayhead">
-    <svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4aa3df"/><stop offset="1" stop-color="#bfe6ff"/></linearGradient></defs>
-      <rect width="400" height="150" fill="url(#sk)"/>
-      <path d="M0 150 L0 120 L110 75 L170 105 L250 50 L330 100 L400 80 L400 150Z" fill="#fff"/>
-      <path d="M0 150 L0 132 L110 92 L170 118 L250 72 L330 115 L400 95 L400 150Z" fill="#e3f1fb"/>
-      <!-- frosted trees 상고대 -->
-      <g fill="#fff" stroke="#b9d9ef" stroke-width="1.5">
-        <path d="M60 140 l12 -34 l12 34z"/><path d="M300 140 l14 -40 l14 40z"/><path d="M340 142 l10 -28 l10 28z"/>
-      </g>
-      <!-- 향적봉 sign -->
-      <g transform="translate(250 44)"><rect x="-2" y="0" width="4" height="26" fill="#6b4e1f"/><rect x="-34" y="-14" width="68" height="16" rx="3" fill="#6b4e1f"/><text x="0" y="-2" font-size="11" fill="#fff" text-anchor="middle" font-family="sans-serif">향적봉 1614m</text></g>
-      <!-- gondola -->
-      <path d="M0 30 L180 0" stroke="#445" stroke-width="1.5"/>
-      <g transform="translate(150 5)"><line x1="0" y1="0" x2="0" y2="8" stroke="#445" stroke-width="1.5"/><rect x="-11" y="8" width="22" height="17" rx="5" fill="#ff7a59"/><rect x="-7" y="11" width="14" height="6" rx="2" fill="#dff3ff"/></g>
-    </svg>
-    <div class="lbl jua" style="color:#1f3c5a;text-shadow:0 2px 4px rgba(255,255,255,.7)"><b>2일차</b><span>12월 28일 월요일</span></div>
-  </div>
-  <div class="tl">
-    <div class="st" style="--c:#1d7fc4"><div class="card">
-      <div class="tm">08:40</div><div class="nm">🚡 덕유산 곤돌라 타기</div>
-      <div class="ds">평일이라 현장에서 표 구매! 9시 첫 운행 전에 도착해요</div>
-      <div class="ad">무주군 설천면 만선로 185 (무주덕유산리조트)</div>
-      <div class="btns"><a class="nav" href="https://map.naver.com/p/search/%EB%AC%B4%EC%A3%BC%EB%8D%95%EC%9C%A0%EC%82%B0%EB%A6%AC%EC%A1%B0%ED%8A%B8%20%EA%B3%A4%EB%8F%84%EB%9D%BC" target="_blank">네이버지도 길찾기</a><a class="tel" href="tel:063-322-9000">📞 전화</a></div>
-    </div></div>
-    <div class="st" style="--c:#4aa3df"><div class="card">
-      <div class="tm">09:30</div><div class="nm">❄️ 설천봉 → 향적봉 눈꽃길</div>
-      <div class="ds">편도 약 600m, 20분 정도. 아이젠 꼭 차고 걸어요. 힘드시면 설천봉 상제루에서 쉬어요</div>
-    </div></div>
-    <div class="st" style="--c:#2f7d5b"><div class="card">
-      <div class="tm">12:00</div><div class="nm">🍚 점심 · 구천동맛집</div>
-      <div class="ds">산채비빔밥과 정갈한 나물 반찬</div>
-      <div class="ad">무주군 설천면 구천동1로 101</div>
-      <div class="btns"><a class="nav" href="https://map.naver.com/p/search/%EA%B5%AC%EC%B2%9C%EB%8F%99%EB%A7%9B%EC%A7%91" target="_blank">네이버지도 길찾기</a><a class="tel" href="tel:063-322-2332">📞 전화</a></div>
-    </div></div>
-    <div class="st" style="--c:#ff7a59"><div class="card">
-      <div class="tm">13:30</div><div class="nm">👋 각자 집으로</div>
-      <div class="ds">할머니 · 할아버지는 익산으로, 우리 가족은 아산으로. 조심히 가세요!</div>
-    </div></div>
-  </div>
+<section class="pack">
+  <h2>꼭 챙겨요</h2>
+  <p class="lead">누르면 챙긴 걸로 표시돼요.</p>
+  <ul>
+    <li><label><input type="checkbox"><span>아이젠 5켤레</span></label></li>
+    <li><label><input type="checkbox"><span>두꺼운 패딩, 장갑, 털모자</span></label></li>
+    <li><label><input type="checkbox"><span>귀마개와 목도리</span></label></li>
+    <li><label><input type="checkbox"><span>핫팩 넉넉히</span></label></li>
+    <li><label><input type="checkbox"><span>미끄럽지 않은 등산화</span></label></li>
+    <li><label><input type="checkbox"><span>보온병에 따뜻한 차</span></label></li>
+    <li><label><input type="checkbox"><span>보조배터리 (추우면 빨리 닳아요)</span></label></li>
+  </ul>
+  <p class="warn">산 위는 영하 15도 안팎까지 내려가고 바람이 세요. 아이와 어르신은 특히 따뜻하게 입혀 주세요.</p>
 </section>
-
-<!-- CHECKLIST -->
-<section>
-  <h2 class="jua"><span class="em">🎒</span>챙겨요</h2>
-  <div class="card chk">
-    <label><input type="checkbox"><span>아이젠 (사람 수대로 5개)</span></label>
-    <label><input type="checkbox"><span>두꺼운 패딩 · 장갑 · 털모자</span></label>
-    <label><input type="checkbox"><span>귀마개 · 목도리</span></label>
-    <label><input type="checkbox"><span>핫팩 넉넉히</span></label>
-    <label><input type="checkbox"><span>등산화 또는 미끄럼 방지 신발</span></label>
-    <label><input type="checkbox"><span>보온병에 따뜻한 차</span></label>
-    <label><input type="checkbox"><span>휴대폰 보조배터리 (추우면 빨리 닳아요)</span></label>
-  </div>
-  <div class="tip">⛰️ 산 위는 영하 15도 안팎까지 내려가고 바람이 세요. 아이와 어르신은 특히 따뜻하게 입혀 주세요.</div>
-</section>
-
-<footer>
-  <div class="big jua">즐거운 여행 되세요! ☃️</div>
-  덕유산 가족여행 · 2026. 12. 27 ~ 28
-</footer>
+<footer>조심히 다녀와요</footer>
 </div>
 
 <script>
-// D-day
 (function(){
   const t=new Date(2026,11,27),n=new Date();n.setHours(0,0,0,0);
-  const d=Math.round((t-n)/86400000),dd=document.getElementById('dd'),tt=document.getElementById('ddt');
-  if(d>0){dd.textContent='D-'+d;tt.textContent='출발까지';}
-  else if(d===0){dd.textContent='D-DAY';tt.textContent='오늘 출발해요!';}
-  else if(d===-1){dd.textContent='여행 중';tt.textContent='눈꽃 보는 날!';}
-  else{dd.textContent='다녀왔어요';tt.textContent='즐거운 추억 끝!';}
+  const d=Math.round((t-n)/86400000),a=document.getElementById('dd'),b=document.getElementById('ddt');
+  if(d>0){a.textContent=d+'일';b.textContent='남았어요'}
+  else if(d===0){a.textContent='오늘';b.textContent='출발해요'}
+  else if(d===-1){a.textContent='여행 중';b.textContent='눈꽃 보는 날'}
+  else{a.textContent='다녀왔어요';b.textContent='즐거운 추억'}
 })();
-// gondola moving along cable
 (function(){
-  const g=document.querySelector('.gon g'),p=document.querySelector('.hero path[d^="M30 470"]');
-  if(!g||!p)return;const L=p.getTotalLength();let s=0;
-  (function step(){s=(s+0.0012)%1;const pt=p.getPointAtLength(L*(s<.5?s*2:2-s*2));g.setAttribute('transform','translate('+pt.x+' '+pt.y+')');requestAnimationFrame(step)})();
-})();
-// snow
-(function(){
-  const c=document.getElementById('snow'),x=c.getContext('2d');let W,H,f=[];
-  function rs(){W=c.width=innerWidth;H=c.height=innerHeight}rs();addEventListener('resize',rs);
-  for(let i=0;i<60;i++)f.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.6+1,s:Math.random()*.6+.3,w:Math.random()*Math.PI*2});
-  (function d(){x.clearRect(0,0,W,H);x.fillStyle='rgba(255,255,255,.9)';
-    for(const p of f){p.y+=p.s;p.w+=.01;p.x+=Math.sin(p.w)*.4;if(p.y>H){p.y=-5;p.x=Math.random()*W}
-      x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}
-    requestAnimationFrame(d)})();
+  const c=document.getElementById('sky'),x=c.getContext('2d'),rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W,H,stars=[],flakes=[];
+  function size(){const r=c.getBoundingClientRect(),p=devicePixelRatio||1;W=r.width;H=r.height;c.width=W*p;c.height=H*p;x.setTransform(p,0,0,p,0,0);
+    stars=[];for(let i=0;i<70;i++)stars.push({x:Math.random()*W,y:Math.random()*H*.45,r:Math.random()*1.1+.3,t:Math.random()*6});
+    flakes=[];for(let i=0;i<45;i++)flakes.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2+.8,s:Math.random()*.5+.25,w:Math.random()*6})}
+  size();addEventListener('resize',size);
+  function draw(){x.clearRect(0,0,W,H);
+    for(const s of stars){s.t+=.02;x.globalAlpha=.4+Math.sin(s.t)*.3;x.fillStyle='#fdf4d6';x.beginPath();x.arc(s.x,s.y,s.r,0,7);x.fill()}
+    x.globalAlpha=.85;x.fillStyle='#fff';
+    for(const f of flakes){if(!rm){f.y+=f.s;f.w+=.01;f.x+=Math.sin(f.w)*.3;if(f.y>H){f.y=-4;f.x=Math.random()*W}}x.beginPath();x.arc(f.x,f.y,f.r,0,7);x.fill()}
+    x.globalAlpha=1;if(!rm)requestAnimationFrame(draw)}
+  draw();
 })();
 </script>
 </body>
