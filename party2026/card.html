@@ -257,7 +257,7 @@ document.querySelectorAll('.pan').forEach(p=>p.children[0].style.backgroundImage
 // 티맵: 안드로이드는 앱이 없으면 설치 화면으로, 아이폰은 설치 안내를 아래에 표시. PC에서는 숨김
 const UA=navigator.userAgent,AND=/Android/i.test(UA),IOS=/iPhone|iPad|iPod/i.test(UA)||(/Mac/.test(UA)&&navigator.maxTouchPoints>1),tm=$('tmap');
 if(!AND&&!IOS)document.body.classList.add('pc');
-if(AND)tm.href=tm.getAttribute('href').replace('tmap:','intent:')+'#Intent;scheme=tmap;package=com.skt.tmap.ku;S.browser_fallback_url='+encodeURIComponent('https://play.google.com/store/apps/details?id=com.skt.tmap.ku')+';end';
+if(AND)tm.href='intent://route?referrer=com.skt.Tmap&goalx=127.1061157&goaly=36.8250101&goalname='+encodeURIComponent('소플러스 천안점')+'#Intent;scheme=tmap;package=com.skt.tmap.ku;S.browser_fallback_url='+encodeURIComponent('https://play.google.com/store/apps/details?id=com.skt.tmap.ku')+';end';
 else tm.onclick=()=>setTimeout(()=>{if(!document.hidden)$('tfail').hidden=false},2500);
 
 // 남은 날짜 (한국 시간 기준)
